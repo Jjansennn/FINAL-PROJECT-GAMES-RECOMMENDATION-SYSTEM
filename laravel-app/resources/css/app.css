@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Theme CSS Custom Properties
+   Applied via class on <html> element by ThemeManager
+   ============================================================ */
+
+/* Dark mode (default) */
+html.dark {
+    --bg-primary:     #1b2838;
+    --bg-nav:         #171a21;
+    --bg-card:        #16202d;
+    --border-color:   #2a475e;
+    --text-primary:   #c6d4df;
+    --text-dim:       #8f98a0;
+    --accent:         #1a9fff;
+    --hero-bg-top:    #1e2d3d;
+    --hero-bg-bottom: #1b2838;
+}
+
+/* Light mode */
+html.light {
+    --bg-primary:     #f3f4f6;
+    --bg-nav:         #ffffff;
+    --bg-card:        #ffffff;
+    --border-color:   #e5e7eb;
+    --text-primary:   #1f2937;
+    --text-dim:       #6b7280;
+    --accent:         #1a9fff;
+    --hero-bg-top:    #dbeafe;
+    --hero-bg-bottom: #eff6ff;
+}

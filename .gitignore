@@ -1,0 +1,60 @@
+# Kiro AI Assistant
+.kiro/
+
+# Datasets (too large for GitHub)
+datasets/
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Pytest / Hypothesis
+.pytest_cache/
+.hypothesis/
+htmlcov/
+.coverage
+coverage.xml
+
+# Models (generated — run notebook to regenerate)
+models/*.pkl
+models/*.py
+models/*.keras
+models/ncf_model/
+models/__pycache__/
+
+# Environment
+.env
+*.env.local
+*.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Laravel (handled by laravel-app/.gitignore)
+laravel-app/vendor/
+laravel-app/node_modules/
+laravel-app/public/build/
+laravel-app/public/hot/
+laravel-app/storage/*.key
+laravel-app/storage/logs/*.log
+laravel-app/.phpunit.result.cache
+laravel-app/.phpunit.cache/
